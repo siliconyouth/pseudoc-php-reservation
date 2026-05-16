@@ -1,0 +1,29 @@
+{
+  "name": "siliconyouth/pseudoc",
+  "description": "Reserved name for the Pseudo programming language CLI (pseudoc). Alias of siliconyouth/pseudo-lang. The actual package will be published when v1.0 Ludens ships. See https://pseudo-lang.com",
+  "type": "library",
+  "keywords": ["pseudo", "pseudoc", "pseudocode", "compiler", "language", "ai"],
+  "homepage": "https://pseudo-lang.com",
+  "license": ["MIT", "Apache-2.0"],
+  "authors": [
+    {
+      "name": "Vladimir Dukelic",
+      "email": "vladimir@dukelic.com",
+      "homepage": "https://github.com/siliconyouth",
+      "role": "Owner"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/siliconyouth/pseudo/issues",
+    "source": "https://github.com/siliconyouth/pseudo",
+    "docs": "https://pseudo-lang.com/docs"
+  },
+  "require": {
+    "php": ">=8.3"
+  },
+  "autoload": {
+    "psr-4": {
+      "SiliconYouth\\Pseudoc\\": "src/"
+    }
+  }
+}
